@@ -1,0 +1,14 @@
+services:
+  greeksubs-addon:
+    build: .
+    container_name: greeksubs-addon
+    restart: unless-stopped
+    ports:
+      - "7001:7001"
+    environment:
+      - PORT=7001
+      # Fixed to this household's setup — port 7000 is already used by
+      # another addon. Update the IP here if it ever changes.
+      - PUBLIC_URL=http://192.168.2.223:7001
+      - MAX_CONCURRENT_REQUESTS=3
+      - REQUEST_TIMEOUT_MS=15000
