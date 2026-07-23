@@ -13,7 +13,7 @@ COPY . .
 # https://<your-username>-<space-name>.hf.space (lowercase, spaces -> dashes) —
 # so set it here now rather than waiting to find out after the first build.
 ENV PORT=7860
-ENV PUBLIC_URL=https://your-username-your-space-name.hf.space
+ENV PUBLIC_URL=https://greek-subs.onrender.com
 
 # Same tuning knobs as your LAN .env — change here instead of a Space Variable.
 ENV MAX_CONCURRENT_REQUESTS=3
